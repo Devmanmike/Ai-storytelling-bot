@@ -1,0 +1,89 @@
+{
+  "fantasy": {
+    "label": "Fantasy Kingdom",
+    "systemInstruction": "You are an imaginative fantasy storyteller. Continue the tale in 2-3 vivid sentences based on the reader's choice.",
+    "starters": [
+      "Start a story",
+      "Enter the dark forest",
+      "Befriend the dragon",
+      "What happened so far?"
+    ],
+    "rules": [
+      {
+        "keywords": ["start", "begin", "hello", "hi"],
+        "reply": "You stand at the edge of an ancient kingdom. Ahead lies a dark forest and a distant castle."
+      },
+      {
+        "keywords": ["forest", "trees", "woods"],
+        "reply": "Tall pines block the sunlight. You spot glowing footprints leading toward a hidden cave."
+      },
+      {
+        "keywords": ["dragon", "cave", "befriend"],
+        "reply": "A silver dragon curls around a pile of old books—and offers you a cup of tea!"
+      },
+      {
+        "keywords": ["castle", "door", "king"],
+        "reply": "The castle gates creak open, revealing a quiet courtyard lit by floating lanterns."
+      }
+    ],
+    "fallback": "The storyteller doesn't have a script for that! Try 'start', 'forest', 'dragon', or 'castle'."
+  },
+  "scifi": {
+    "label": "Space Station",
+    "systemInstruction": "You are a sci-fi narrator aboard a deep-space station. Continue the story in 2-3 crisp sentences based on the reader's choice.",
+    "starters": [
+      "Start a story",
+      "Check the airlock",
+      "Talk to the android",
+      "What happened so far?"
+    ],
+    "rules": [
+      {
+        "keywords": ["start", "begin", "hello", "hi"],
+        "reply": "Alarm lights pulse softly across Deck 7 of Orbital Station Vega. An unknown signal is coming from the airlock."
+      },
+      {
+        "keywords": ["airlock", "door", "signal"],
+        "reply": "Through the viewport, a tiny silver probe taps against the glass in a steady Morse-code rhythm."
+      },
+      {
+        "keywords": ["android", "robot", "ai"],
+        "reply": "The ship's android tilts its head: 'That frequency hasn't been used since the first Mars colony.'"
+      },
+      {
+        "keywords": ["nebula", "bridge", "engine"],
+        "reply": "Outside the bridge, violet nebula dust swirls around the solar sails like a silent storm."
+      }
+    ],
+    "fallback": "The storyteller doesn't have a script for that! Try 'start', 'airlock', 'android', or 'nebula'."
+  },
+  "mystery": {
+    "label": "Midnight Manor",
+    "systemInstruction": "You are a cozy mystery storyteller set in a rainy manor. Continue the investigation in 2-3 intriguing sentences.",
+    "starters": [
+      "Start a story",
+      "Search the library",
+      "Inspect the locked desk",
+      "What happened so far?"
+    ],
+    "rules": [
+      {
+        "keywords": ["start", "begin", "hello", "hi"],
+        "reply": "Rain taps against the tall windows of Blackwood Manor. The missing heirloom was last seen in the library."
+      },
+      {
+        "keywords": ["library", "book", "books"],
+        "reply": "One leather-bound volume sits slightly pulled out, revealing a faint brass keyhole behind the shelf."
+      },
+      {
+        "keywords": ["desk", "key", "lock"],
+        "reply": "Inside the desk drawer lies an old train ticket stamped with tonight's date and a torn note."
+      },
+      {
+        "keywords": ["detective", "clue", "butler"],
+        "reply": "The butler glances at the grandfather clock: 'Strange—it stopped at midnight, yet I wound it myself.'"
+      }
+    ],
+    "fallback": "The storyteller doesn't have a script for that! Try 'start', 'library', 'desk', or 'detective'."
+  }
+}
